@@ -1,1 +1,23 @@
-
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = "Solistia"
+include ':app'
+Oti/
+├── .github/workflows/build.yml
+├── app/
+│   ├── build.gradle
+│   └── src/main/
+│       ├── AndroidManifest.xml
+│       └── java/com/example/solistia/MainActivity.java
+└── settings.gradle
