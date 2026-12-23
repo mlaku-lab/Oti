@@ -21,7 +21,9 @@ jobs:
       - run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.9'
+       gradle-version: '8.9'    
+      - run: find . -type f -not -path './.git/*'
+      - run: cat settings.gradle || true
       - run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
